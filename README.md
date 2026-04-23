@@ -1,4 +1,4 @@
-AI generated Content to help me setup a VPN when I needed.
+AI generated Content to help me setup a VPN when I need it.
 
 # Azure VPN Gateway - France Central
 
