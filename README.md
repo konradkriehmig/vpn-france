@@ -1,3 +1,5 @@
+AI generated Content to help me setup a VPN when I needed.
+
 # Azure VPN Gateway - France Central
 
 This repository contains Terraform configuration to deploy a Route-Based VPN Gateway in Azure (France Central region).
